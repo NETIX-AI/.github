@@ -5,8 +5,8 @@ body:
     id: parent
     attributes:
       label: Parent
-      description: "Link to the spec this belongs to, or None."
-      placeholder: "#123"
+      description: "The roadmap item this ticket belongs to, as its identifier and address, or none (bug)."
+      placeholder: "<identifier> <address>, or none (bug)"
     validations:
       required: true
   - type: textarea
