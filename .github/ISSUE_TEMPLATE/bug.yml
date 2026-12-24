@@ -19,6 +19,14 @@ body:
         2. ...
     validations:
       required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: "The error report or reported issue this came from, by its identifier. Otherwise None."
+      placeholder: "None"
+    validations:
+      required: false
   - type: textarea
     id: build
     attributes:
