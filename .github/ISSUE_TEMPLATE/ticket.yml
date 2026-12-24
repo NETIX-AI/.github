@@ -47,4 +47,4 @@ body:
       label: Out of scope
       description: "What this ticket leaves alone, or None."
     validations:
-      required: true
+      required: false
