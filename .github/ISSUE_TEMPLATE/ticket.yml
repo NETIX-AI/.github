@@ -20,9 +20,9 @@ body:
     id: criteria
     attributes:
       label: Acceptance criteria
-      description: "One checkbox per result, each naming the acceptance case of the spec it proves (A01) and the command or test that proves it."
+      description: "One checkbox per result, each with the command or test that proves it. If the parent has a spec, also name the acceptance case ID it proves, such as A01."
       placeholder: |
-        - [ ] A01: an empty name is rejected with a clear message. Proof: the form validation test
+        - [ ] An empty name is rejected with a clear message. Proof: the form validation test
     validations:
       required: true
   - type: input
