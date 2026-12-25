@@ -27,7 +27,7 @@ A mistake here shows internal detail to the public, or breaks issue creation in 
 
 ## Cross-repo contracts
 - Every repository in the organization without its own template uses these files. Four repositories ship their own pull request template and are not affected by a change here; two of them also ship their own issue templates.
-- The other public organization keeps its own copy of these templates. A change to the three sections or to the form fields belongs in both.
+- The other public organization keeps its own copy of these templates. A change to the three sections or to the form fields belongs in both, except the ticket form's Parent field and the bug form's Source field, which only this copy has.
 
 ## Verify
 No runnable checks: review by reading. Read a changed form's YAML in full, then its preview on GitHub.
