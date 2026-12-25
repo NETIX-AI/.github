@@ -5,8 +5,8 @@ body:
     id: parent
     attributes:
       label: Parent
-      description: "The roadmap item this ticket belongs to, as its identifier and address, or none (bug)."
-      placeholder: "<identifier> <address>, or none (bug)"
+      description: "The roadmap item this ticket belongs to, as its identifier and address. If it has none, write none and the reason in brackets, such as none (bug)."
+      placeholder: "<identifier> <address>, or none (reason)"
     validations:
       required: true
   - type: textarea
