@@ -77,31 +77,9 @@ Start new services and applications from these templates:
 
 | Template | Description | Stack |
 |----------|-------------|-------|
-| [**backend-template**](https://github.com/NETIX-AI/backend-template) | Django backend scaffold with authentication, logging and CI configuration | ![Node.js](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) |
+| [**backend-template**](https://github.com/NETIX-AI/backend-template) | Django backend scaffold with authentication, logging and CI configuration | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) |
 | [**frontend-template**](https://github.com/NETIX-AI/frontend-template) | React frontend scaffold with components, routing and state management | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) |
 | [**mobile-template**](https://github.com/NETIX-AI/mobile-template) | Cross-platform mobile app starter with native integrations and CI pipelines | ![React Native](https://img.shields.io/badge/-React%20Native-61DAFB?style=flat&logo=react&logoColor=black) |
-
----
-
-## What Lives Here
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Project%20Templates-0A84FF?style=for-the-badge" alt="Templates">
-<img src="https://img.shields.io/badge/Internal%20Tooling-7B61FF?style=for-the-badge" alt="Tooling">
-<img src="https://img.shields.io/badge/CI%2FCD%20Pipelines-FF6F00?style=for-the-badge" alt="CI/CD">
-<img src="https://img.shields.io/badge/Team%20Standards-0F9D58?style=for-the-badge" alt="Standards">
-<img src="https://img.shields.io/badge/Prototypes-455A64?style=for-the-badge" alt="Prototypes">
-
-</div>
-
-This organization supports the product development with:
-
-- **Backend service foundations** for APIs, integrations, auth, and data workflows
-- **Frontend foundations** for dashboards, operator consoles, and product UIs
-- **Mobile foundations** for technician apps, field workflows, and on-the-go operations
-- **Delivery standards** for linting, testing, CI/CD, observability, and security
-- **Reusable patterns** that keep teams aligned across platform initiatives
 
 ---
 
@@ -138,5 +116,5 @@ All repositories in this org follow shared conventions:
 </div>
 
 <div align="center">
-<sub>Built with ❤️ by the NETIX.AI team &nbsp;·&nbsp; © 2024 NETIX.AI &nbsp;·&nbsp; <a href="https://www.netix.ai">netix.ai</a></sub>
+<sub>Built with ❤️ by the NETIX.AI team &nbsp;·&nbsp; © NETIX.AI &nbsp;·&nbsp; <a href="https://www.netix.ai">netix.ai</a></sub>
 </div>
